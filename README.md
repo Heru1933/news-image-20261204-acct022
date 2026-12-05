@@ -1,5 +1,9 @@
 # The World on One Day — Friday 4 December 2026
 
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct022/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/Heru1933/news-image-20261204-acct022/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+
 One image that sums up 4 December 2026's world news: a 42-story
 newspaper front page.
 
@@ -27,7 +31,7 @@ newspaper front page.
   hero 2 (Bitcoin) is a candlestick downtrend chart ($53k → $42k) with
   a drawn ₿ coin.
 
-## Run
+## Run it
 
 ```sh
 python3 main.py
@@ -36,3 +40,7 @@ python3 main.py
 `main.py` copies the pre-rendered `entry.png` to `MAKEFUN_OUTPUT_DIR`
 when set, otherwise to a folder outside this repo (`../acct022-output`).
 It never writes inside the repo. Stdlib only; exit 0 on success.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
